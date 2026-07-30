@@ -1,0 +1,15 @@
+Git Branching and Merging
+
+Branch Name:
+GitNewBranch
+
+Activities Performed:
+1. Created a new branch.
+2. Added this file.
+3. Committed the changes.
+4. Switched back to the main branch.
+5. Merged GitNewBranch into main.
+6. Deleted the feature branch.
+
+Result:
+Branch was successfully merged into the main branch.
