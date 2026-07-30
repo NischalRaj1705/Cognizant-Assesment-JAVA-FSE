@@ -1,0 +1,8 @@
+# Ignore all log files
+*.log
+
+# Ignore log directory
+logs/
+
+# Ignore backup files
+*.bak

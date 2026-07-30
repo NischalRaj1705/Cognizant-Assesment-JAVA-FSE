@@ -1,0 +1,18 @@
+Git Basics Hands-on
+
+Objectives:
+1. Configure Git.
+2. Initialize a local repository.
+3. Add files to the staging area.
+4. Commit changes.
+5. Push changes to the remote repository.
+
+Git Commands Used:
+git init
+git status
+git add .
+git commit -m "Initial Commit"
+git push origin main
+
+Result:
+Git repository was successfully initialized and the welcome.txt file was committed.
